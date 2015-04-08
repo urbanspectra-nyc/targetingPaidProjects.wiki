@@ -9,3 +9,5 @@ Welcome to the targetingPaidProjects wiki!
 7. billing
 
 https://help.github.com/articles/using-jekyll-with-pages/
+
+If you have questions, then please email me at jjdonson@gmail.com
